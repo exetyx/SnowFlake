@@ -2,6 +2,10 @@
 
 Desktop snowfall for Windows 10 / 11  
 Снегопад для рабочего стола Windows 10 / 11
+<div align="center">
+  <img src="./SnowFlake.svg" alt="SnowFlake Animation" width="600" />
+</div>
+
 
 ---
 
